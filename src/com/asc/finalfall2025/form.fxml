@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<GridPane fx:controller="com.asc.finalfall2025.FormController"
+          xmlns:fx="http://javafx.com/fxml"
+          hgap="15" vgap="15">
+          
+          <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- company logo  -->
+    <ImageView fx:id="companyLogo" GridPane.columnIndex="0" GridPane.rowIndex="0"
+               fitHeight="180" fitWidth="250" preserveRatio="true"
+               GridPane.columnSpan="2"/>
+
+    <!-- full name -->
+    <Label text="Full Name:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <TextField fx:id="fullNameField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+    <!-- contact number -->
+    <Label text="Contact Number:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+    <TextField fx:id="contactField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+    <!-- education -->
+    <Label text="Education:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+    <ComboBox fx:id="educationCombo" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+    <!-- date -->
+    <Label text="Application Date:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+    <DatePicker fx:id="datePicker" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+    <!-- salary  -->
+    <Label text="Salary:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+    <TextField fx:id="salaryField" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+    <!-- submit button -->
+    <Button text="Submit Application"
+            fx:id="submitButton"
+            onAction="#handleSubmit"
+            GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+</GridPane>
